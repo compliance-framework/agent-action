@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.6](https://github.com/compliance-framework/agent-action/compare/v0.0.5...v0.0.6) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.9.7 ([#25](https://github.com/compliance-framework/agent-action/issues/25)) ([0ddeb38](https://github.com/compliance-framework/agent-action/commit/0ddeb3865f1f8356e1b6ea20e5e7e2f251a5e2d5))
+
 ## [0.0.5](https://github.com/compliance-framework/agent-action/compare/v0.0.4...v0.0.5) (2026-11-02)
 
 
